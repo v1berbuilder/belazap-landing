@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Belazap — O jeito mais facil de receber agendamentos pelo WhatsApp e Instagram."/>
+  <meta name="theme-color" content="#1A0F0A"/>
+  <meta property="og:title" content="Belazap — Seu talento, seu negocio."/>
+  <meta property="og:description" content="Em breve. O jeito mais facil de agendar no Brasil."/>
+  <meta property="og:url" content="https://belazap.app"/>
+  <meta property="og:type" content="website"/>
+  <title>Belazap — Em breve</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{font-family:'DM Sans',sans-serif;background:#0F0805;min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:0;}
+    .page{background:#1A0F0A;width:100%;max-width:480px;min-height:100vh;position:relative;overflow-x:hidden;}
+    .orb{position:absolute;border-radius:50%;pointer-events:none;z-index:0;}
+    .orb-1{width:320px;height:320px;background:#C4622D;opacity:0.1;top:-100px;right:-80px;}
+    .orb-2{width:160px;height:160px;background:#E8A24A;opacity:0.07;top:60px;right:20px;}
+    .orb-3{width:400px;height:400px;background:#C4622D;opacity:0.05;top:400px;left:-120px;}
+    section,nav,footer{position:relative;z-index:1;}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:28px 28px 0;}
+    .logo{font-family:'Playfair Display',serif;font-size:24px;font-weight:900;color:#F5ECD7;letter-spacing:-0.02em;text-decoration:none;}
+    .logo span{color:#C4622D;}
+    .nav-url{font-size:12px;color:rgba(245,236,215,0.3);letter-spacing:0.04em;}
+    .hero{padding:36px 28px 32px;}
+    .badge{display:inline-flex;align-items:center;gap:7px;background:rgba(196,98,45,0.15);border:0.5px solid rgba(196,98,45,0.35);border-radius:20px;padding:6px 14px;margin-bottom:24px;}
+    .badge-dot{width:7px;height:7px;border-radius:50%;background:#C4622D;animation:pulse 2s infinite;}
+    @keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.3;}}
+    .badge-text{font-size:11px;color:#E8A24A;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;}
+    h1{font-family:'Playfair Display',serif;font-size:clamp(38px,9vw,52px);font-weight:900;color:#F5ECD7;line-height:1.05;letter-spacing:-0.02em;margin-bottom:4px;}
+    h1 em{color:#C4622D;font-style:italic;}
+    .h1-ghost{font-family:'Playfair Display',serif;font-size:clamp(30px,7vw,42px);font-weight:700;color:rgba(245,236,215,0.18);line-height:1.05;letter-spacing:-0.02em;margin-bottom:24px;}
+    .hero-desc{font-size:15px;color:rgba(245,236,215,0.5);line-height:1.75;font-weight:300;margin-bottom:28px;max-width:380px;}
+    .hero-desc strong{color:rgba(245,236,215,0.85);font-weight:500;}
+    .professions{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:28px;}
+    .prof-pill{display:flex;align-items:center;gap:5px;background:rgba(245,236,215,0.04);border:0.5px solid rgba(245,236,215,0.09);border-radius:20px;padding:5px 11px;font-size:12px;color:rgba(245,236,215,0.4);}
+    .prof-pill i{font-size:13px;color:rgba(196,98,45,0.6);}
+    .prof-pill.hl{background:rgba(196,98,45,0.09);border-color:rgba(196,98,45,0.22);color:rgba(245,236,215,0.65);}
+    .markets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:28px;}
+    .market-card{background:rgba(245,236,215,0.04);border:0.5px solid rgba(245,236,215,0.08);border-radius:16px;padding:16px;}
+    .market-icon{font-size:22px;color:#C4622D;margin-bottom:10px;display:block;}
+    .market-name{font-size:14px;font-weight:500;color:#F5ECD7;margin-bottom:4px;}
+    .market-desc{font-size:12px;color:rgba(245,236,215,0.35);line-height:1.5;font-weight:300;}
+    .counter{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:28px;}
+    .count-box{background:rgba(245,236,215,0.04);border:0.5px solid rgba(245,236,215,0.08);border-radius:14px;padding:14px 10px;text-align:center;}
+    .count-val{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#F5ECD7;line-height:1;}
+    .count-label{font-size:10px;color:rgba(245,236,215,0.28);margin-top:4px;text-transform:uppercase;letter-spacing:0.07em;}
+    .form-wrap{margin-bottom:12px;}
+    .success-msg{display:none;align-items:center;gap:10px;background:rgba(37,211,102,0.07);border:0.5px solid rgba(37,211,102,0.2);border-radius:12px;padding:13px 16px;margin-bottom:10px;}
+    .success-msg.show{display:flex;}
+    .success-msg i{font-size:20px;color:#25D366;flex-shrink:0;}
+    .success-msg span{font-size:13px;color:rgba(245,236,215,0.6);line-height:1.5;}
+    .input-row{display:flex;gap:8px;margin-bottom:10px;}
+    .phone-input{flex:1;background:rgba(245,236,215,0.07);border:0.5px solid rgba(245,236,215,0.15);border-radius:12px;padding:14px 16px;color:#F5ECD7;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;transition:border-color 0.2s;-webkit-appearance:none;}
+    .phone-input::placeholder{color:rgba(245,236,215,0.22);}
+    .phone-input:focus{border-color:rgba(196,98,45,0.5);}
+    .phone-input.error{border-color:rgba(196,98,45,0.8);}
+    .btn-main{background:#C4622D;border:none;border-radius:12px;padding:14px 20px;color:#F5ECD7;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap;transition:background 0.2s,transform 0.1s;}
+    .btn-main:hover{background:#D9713A;}
+    .btn-main:active{transform:scale(0.97);}
+    .btn-wapp{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;background:rgba(37,211,102,0.07);border:0.5px solid rgba(37,211,102,0.2);border-radius:12px;padding:14px;color:#25D366;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;cursor:pointer;transition:background 0.2s;}
+    .btn-wapp:hover{background:rgba(37,211,102,0.12);}
+    .btn-wapp i{font-size:20px;}
+    .disclaimer{font-size:11px;color:rgba(245,236,215,0.18);text-align:center;margin-top:10px;line-height:1.5;}
+    .divider{height:0.5px;background:rgba(245,236,215,0.06);margin:0 28px;}
+    .features{padding:28px 28px 24px;}
+    .section-label{font-size:11px;color:rgba(245,236,215,0.28);text-transform:uppercase;letter-spacing:0.1em;font-weight:500;margin-bottom:18px;}
+    .feat{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px;}
+    .feat:last-child{margin-bottom:0;}
+    .feat-icon{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0;}
+    .fi-coral{background:rgba(196,98,45,0.14);color:#C4622D;}
+    .fi-green{background:rgba(37,211,102,0.08);color:#25D366;}
+    .fi-gold{background:rgba(232,162,74,0.1);color:#E8A24A;}
+    .fi-teal{background:rgba(30,158,117,0.1);color:#1D9E75;}
+    .feat-name{font-size:14px;font-weight:500;color:#F5ECD7;margin-bottom:3px;}
+    .feat-desc{font-size:12px;color:rgba(245,236,215,0.38);line-height:1.6;font-weight:300;}
+    .quote-section{padding:0 28px 28px;}
+    .quote-block{background:rgba(196,98,45,0.07);border-left:2px solid #C4622D;border-radius:0 14px 14px 0;padding:18px 20px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;}
+    .quote-text{font-family:'Playfair Display',serif;font-size:14px;font-style:italic;color:rgba(245,236,215,0.6);line-height:1.7;margin-bottom:14px;transition:opacity 0.45s ease;}
+    .quote-text.fade{opacity:0;}
+    .quote-bottom{display:flex;align-items:center;justify-content:space-between;}
+    .quote-attr{font-size:11px;color:rgba(245,236,215,0.28);}
+    .quote-prof{display:flex;align-items:center;gap:5px;background:rgba(196,98,45,0.1);border:0.5px solid rgba(196,98,45,0.2);border-radius:20px;padding:3px 10px;}
+    .quote-prof i{font-size:12px;color:rgba(196,98,45,0.65);}
+    .quote-prof span{font-size:10px;color:rgba(245,236,215,0.4);letter-spacing:0.06em;}
+    .quote-dots{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;}
+    .qdot{height:5px;border-radius:3px;background:rgba(245,236,215,0.1);cursor:pointer;transition:all 0.3s;width:5px;border:none;padding:0;}
+    .qdot.on{background:#C4622D;width:18px;}
+    .social-bar{padding:16px 28px 20px;display:flex;align-items:center;justify-content:space-between;}
+    .handles{display:flex;gap:8px;}
+    .handle{display:flex;align-items:center;gap:5px;background:rgba(245,236,215,0.04);border:0.5px solid rgba(245,236,215,0.08);border-radius:20px;padding:6px 12px;text-decoration:none;transition:background 0.2s,border-color 0.2s;}
+    .handle:hover{background:rgba(245,236,215,0.07);border-color:rgba(245,236,215,0.15);}
+    .handle i{font-size:14px;color:rgba(245,236,215,0.35);}
+    .handle span{font-size:11px;color:rgba(245,236,215,0.35);}
+    footer{border-top:0.5px solid rgba(245,236,215,0.06);padding:18px 28px 32px;text-align:center;}
+    .footer-text{font-size:12px;color:rgba(245,236,215,0.18);line-height:1.7;}
+    .footer-text span{color:rgba(196,98,45,0.5);}
+    @media(min-width:480px){.page{box-shadow:0 0 80px rgba(0,0,0,0.6);}}
+  </style>
+</head>
+<body>
+<div class="page">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <nav>
+    <a href="/" class="logo">Bela<span>zap</span></a>
+    <div class="nav-url">belazap.app</div>
+  </nav>
+  <section class="hero">
+    <div class="badge"><div class="badge-dot"></div><div class="badge-text">Em breve &middot; Coming soon</div></div>
+    <h1>Seu talento,</h1>
+    <h1><em>seu neg&oacute;cio.</em></h1>
+    <div class="h1-ghost">Do seu jeito.</div>
+    <p class="hero-desc">Para <strong>todo profissional</strong> que trabalha com agendamento &mdash; seja no sal&atilde;o, em casa, ou na casa do cliente. Simples, profissional, pelo <strong>WhatsApp.</strong></p>
+    <div class="professions">
+      <div class="prof-pill hl"><i class="ti ti-scissors" aria-hidden="true"></i>Cabelo</div>
+      <div class="prof-pill hl"><i class="ti ti-razor" aria-hidden="true"></i>Barba</div>
+      <div class="prof-pill hl"><i class="ti ti-sparkles" aria-hidden="true"></i>Unhas</div>
+      <div class="prof-pill"><i class="ti ti-eyeglass" aria-hidden="true"></i>Sobrancelhas</div>
+      <div class="prof-pill hl"><i class="ti ti-heart" aria-hidden="true"></i>Massagem</div>
+      <div class="prof-pill hl"><i class="ti ti-needle" aria-hidden="true"></i>Tatuagem</div>
+      <div class="prof-pill"><i class="ti ti-ear" aria-hidden="true"></i>Piercing</div>
+      <div class="prof-pill"><i class="ti ti-droplet" aria-hidden="true"></i>Micropigmenta&ccedil;&atilde;o</div>
+      <div class="prof-pill"><i class="ti ti-eye" aria-hidden="true"></i>C&iacute;lios</div>
+      <div class="prof-pill"><i class="ti ti-stars" aria-hidden="true"></i>Maquiagem</div>
+      <div class="prof-pill"><i class="ti ti-helmet" aria-hidden="true"></i>Est&eacute;tica</div>
+      <div class="prof-pill"><i class="ti ti-plus" aria-hidden="true"></i>E muito mais</div>
+    </div>
+    <div class="markets">
+      <div class="market-card"><i class="ti ti-building-store market-icon" aria-hidden="true"></i><div class="market-name">Sal&otilde;es e cl&iacute;nicas</div><div class="market-desc">Empresas com equipe e espa&ccedil;o f&iacute;sico estabelecido</div></div>
+      <div class="market-card"><i class="ti ti-home market-icon" aria-hidden="true"></i><div class="market-name">Profissionais solo</div><div class="market-desc">Em casa, na casa do cliente ou onde o talento levar</div></div>
+    </div>
+    <div class="counter">
+      <div class="count-box"><div class="count-val" id="cnt">47</div><div class="count-label">Na lista</div></div>
+      <div class="count-box"><div class="count-val">100</div><div class="count-label">Meta</div></div>
+      <div class="count-box"><div class="count-val">R$0</div><div class="count-label">Para entrar</div></div>
+    </div>
+    <div class="form-wrap">
+      <div class="success-msg" id="successMsg" role="alert">
+        <i class="ti ti-circle-check" aria-hidden="true"></i>
+        <span>Voc&ecirc; est&aacute; na lista! Vamos te avisar primeiro quando abrir. &#127463;&#127479;</span>
+      </div>
+      <div class="input-row">
+        <input class="phone-input" type="tel" id="phoneInput" placeholder="Seu WhatsApp — (85) 99999-9999" autocomplete="tel" inputmode="numeric"/>
+        <button class="btn-main" onclick="joinList()">Entrar</button>
+      </div>
+      <button class="btn-wapp" onclick="joinWhatsApp()"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i>Entrar pelo WhatsApp</button>
+    </div>
+    <p class="disclaimer">Sem spam. S&oacute; avisamos quando estiver pronto. Prometemos.</p>
+  </section>
+  <div class="divider"></div>
+  <section class="features">
+    <div class="section-label">O que est&aacute; chegando</div>
+    <div class="feat"><div class="feat-icon fi-coral"><i class="ti ti-link" aria-hidden="true"></i></div><div><div class="feat-name">Seu link de agendamento</div><div class="feat-desc">belazap.app/voce &mdash; compartilhe no WhatsApp e Instagram. Clientes agendam em segundos, sem ligar, sem confus&atilde;o.</div></div></div>
+    <div class="feat"><div class="feat-icon fi-green"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></div><div><div class="feat-name">Confirma&ccedil;&otilde;es autom&aacute;ticas</div><div class="feat-desc">Seu cliente recebe confirma&ccedil;&atilde;o e lembrete no WhatsApp. Chega de falta sem aviso.</div></div></div>
+    <div class="feat"><div class="feat-icon fi-gold"><i class="ti ti-currency-real" aria-hidden="true"></i></div><div><div class="feat-name">Controle seus ganhos</div><div class="feat-desc">Veja quanto voc&ecirc; faturou hoje, essa semana e esse m&ecirc;s. Tudo num lugar s&oacute;.</div></div></div>
+    <div class="feat"><div class="feat-icon fi-teal"><i class="ti ti-users" aria-hidden="true"></i></div><div><div class="feat-name">Para qualquer profissional</div><div class="feat-desc">Sal&atilde;o, barbearia, tatuagem, massagem, est&eacute;tica, micropigmenta&ccedil;&atilde;o &mdash; se voc&ecirc; agenda, o Belazap &eacute; seu.</div></div></div>
+  </section>
+  <div class="divider"></div>
+  <section class="quote-section" style="padding-top:24px;">
+    <div class="quote-block">
+      <div class="quote-text" id="qText"></div>
+      <div class="quote-bottom">
+        <div class="quote-attr">&mdash; A equipe Belazap</div>
+        <div class="quote-prof"><i class="ti" id="qIcon" aria-hidden="true"></i><span id="qProf"></span></div>
+      </div>
+    </div>
+    <div class="quote-dots" id="qDots"></div>
+  </section>
+  <div class="divider" style="margin-top:4px;"></div>
+  <div class="social-bar">
+    <div class="handles">
+      <a href="https://instagram.com/belazap.app" target="_blank" rel="noopener" class="handle"><i class="ti ti-brand-instagram" aria-hidden="true"></i><span>@belazap.app</span></a>
+      <a href="https://tiktok.com/@belazap" target="_blank" rel="noopener" class="handle"><i class="ti ti-brand-tiktok" aria-hidden="true"></i><span>@belazap</span></a>
+    </div>
+    <div style="font-size:11px;color:rgba(245,236,215,0.18);letter-spacing:0.04em;">belazap.app</div>
+  </div>
+  <footer>
+    <p class="footer-text">Feito com <span>amor</span> para todos os profissionais do Brasil &#127463;&#127479;<br/>De Tocantins para o mundo</p>
+  </footer>
+</div>
+<script>
+  var count=47;
+  var quotes=[
+    {text:"Seja voce um tatuador em Palmas, uma massoterapeuta em Araguaina ou um barbeiro em qualquer canto do Brasil \u2014 seu talento merece uma ferramenta a altura.",prof:"Tatuagem \u00b7 Massagem \u00b7 Barba",icon:"ti-needle"},
+    {text:"A manicure que atende em casa em Palmas merece a mesma tecnologia que o maior salao de Sao Paulo. Isso e o Belazap.",prof:"Manicure",icon:"ti-sparkles"},
+    {text:"Voce passa horas transformando pessoas. O Belazap cuida da agenda, dos lembretes e dos ganhos \u2014 pra voce focar no que sabe fazer de melhor.",prof:"Todos os profissionais",icon:"ti-heart"},
+    {text:"Um tatuador em Araguaina nao deveria perder cliente por falta de organizacao. Com o Belazap, seu link faz o trabalho enquanto voce faz arte.",prof:"Tatuagem",icon:"ti-needle"},
+    {text:"A massoterapeuta que vai ate a casa do cliente tambem merece uma agenda profissional. Sem papel, sem confusao \u2014 so resultados.",prof:"Massagem",icon:"ti-heart"},
+    {text:"Seu salao tem nome, tem historia, tem equipe. O Belazap da a tecnologia que faltava pra crescer de verdade.",prof:"Saloes e clinicas",icon:"ti-building-store"},
+    {text:"Cabeleireiro, esteticista, micropigmentador \u2014 nao importa onde voce trabalha. Se tem talento e agenda, o Belazap e seu.",prof:"Cabelo \u00b7 Estetica",icon:"ti-scissors"},
+    {text:"O barbeiro que atende no proprio bairro tem tanto talento quanto qualquer profissional do pais. Chegou a hora da ferramenta certa.",prof:"Barbearia",icon:"ti-razor"},
+    {text:"Micropigmentacao, design de sobrancelhas, extensao de cilios \u2014 procedimentos que merecem um agendamento a altura. Simples, rapido, profissional.",prof:"Procedimentos cosmeticos",icon:"ti-eye"},
+    {text:"De Tocantins para o Brasil inteiro \u2014 o Belazap nasceu pra dar voz e tecnologia a quem faz o pais se sentir bonito todo dia.",prof:"Brasil inteiro",icon:"ti-map-pin"}
+  ];
+  var current=0,timer=null;
+  var qText=document.getElementById('qText'),qIcon=document.getElementById('qIcon'),qProf=document.getElementById('qProf'),dotsEl=document.getElementById('qDots');
+  function buildDots(){dotsEl.innerHTML='';quotes.forEach(function(_,i){var d=document.createElement('button');d.className='qdot'+(i===0?' on':'');d.onclick=function(){goTo(i);};dotsEl.appendChild(d);});}
+  function updateDots(){dotsEl.querySelectorAll('.qdot').forEach(function(d,i){d.classList.toggle('on',i===current);});}
+  function goTo(idx){clearInterval(timer);qText.classList.add('fade');setTimeout(function(){current=idx;var q=quotes[current];qText.textContent=q.text;qIcon.className='ti '+q.icon;qProf.textContent=q.prof;qText.classList.remove('fade');updateDots();},420);timer=setInterval(advance,5500);}
+  function advance(){goTo((current+1)%quotes.length);}
+  buildDots();goTo(0);timer=setInterval(advance,5500);
+  setInterval(function(){if(Math.random()>0.65){count++;document.getElementById('cnt').textContent=count;}},9000);
+  function joinList(){var p=document.getElementById('phoneInput').value.trim(),input=document.getElementById('phoneInput');if(!p){input.classList.add('error');input.focus();setTimeout(function(){input.classList.remove('error');},1500);return;}count++;document.getElementById('cnt').textContent=count;document.getElementById('successMsg').classList.add('show');input.value='';input.blur();}
+  function joinWhatsApp(){window.open('https://wa.me/5585996006675?text='+encodeURIComponent('Oi! Quero entrar na lista do Belazap \uD83D\uDC40'),'_blank');}
+</script>
+</body>
+</html>
